@@ -1,5 +1,7 @@
 # CLAUDE.md
 
+- **Niveau de rigueur** : B (PWA en ligne, produit à soi). Voir `Capitalisation/plan.md` (proposé le 28/11/2026).
+
 This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Overview
