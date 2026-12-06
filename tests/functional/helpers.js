@@ -7,7 +7,16 @@
  * ils verifient les criteres d'acceptation des user stories du BACKLOG.
  * Les tests E2E sans aucune simulation sont dans tests/e2e/.
  */
-import { expect } from '@playwright/test';
+import fs from 'node:fs';
+import { test as base, expect } from '@playwright/test';
+
+// TST-04 : `test` etendu, a importer depuis ce fichier par chaque spec. Le contexte
+// (donc la page par defaut) recoit les donnees publiques simulees : les tests ne
+// lisent jamais les fiches, notes ou etats de la vraie base.
+export const test = base.extend({
+    context: async ({ context }, use) => { await routePublicData(context); await use(context); }
+});
+export { expect };
 
 
 export const BASE_URL = 'http://localhost:8080';
@@ -33,7 +42,38 @@ export async function captureEvents(page, status = 200) {
 export async function newTestContext(browser, options = {}) {
     const context = await browser.newContext(options);
     await context.route(EVENTS_ROUTE, route => route.fulfill({ status: 200, contentType: 'application/json', body: 'null' }));
+    await routePublicData(context);
     return context;
+}
+
+// TST-04 : lectures publiques simulees sur le CONTEXTE (une route posee sur la
+// page l'emporte : routeDistributors, routeSignals... gardent la priorite).
+// Fixtures : tests/fixtures/ (copie des fiches de demo du 2026-12-06).
+const readFixture = (name) => JSON.parse(fs.readFileSync(new URL(`../fixtures/${name}.json`, import.meta.url), 'utf8'));
+
+export async function routePublicData(context) {
+    const tables = {
+        distributors: () => readFixture('distributors'),
+        distributor_ratings: () => readFixture('distributor_ratings'),
+        distributor_operators: () => [],
+        distributor_status: () => [],
+        product_availability: () => [],
+        reviews: () => []
+    };
+    for (const [table, rows] of Object.entries(tables)) {
+        await context.route(url => url.pathname.endsWith(`/rest/v1/${table}`), route => {
+            const req = route.request();
+            if (req.method() !== 'GET') return route.fallback();
+            let data = rows();
+            const eq = new URL(req.url()).searchParams.get('distributor_id');
+            if (eq && eq.startsWith('eq.')) data = data.filter(r => r.distributor_id === eq.slice(3));
+            if ((req.headers()['accept'] || '').includes('application/vnd.pgrst.object+json')) {
+                if (!data.length) return route.fulfill({ status: 406, contentType: 'application/json', body: JSON.stringify({ code: 'PGRST116', message: 'The result contains 0 rows' }) });
+                return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(data[0]) });
+            }
+            return route.fulfill({ status: 200, contentType: 'application/json', body: JSON.stringify(data) });
+        });
+    }
 }
 
 // ============================================

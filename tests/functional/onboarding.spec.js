@@ -4,8 +4,7 @@
  * User stories couvertes : EPIC-T1 T1-US5 (geolocalisation obligatoire), audit UX-02 / UX-15 (accueil), deep link QR avant consentement.
  * Serveur simule la ou il le faut (voir helpers.js). Lancer : npm run test:functional
  */
-import { test, expect } from '@playwright/test';
-import { BASE_URL, EVENTS_ROUTE, setupApp, overlayGone, newTestContext } from './helpers.js';
+import { test, expect, BASE_URL, EVENTS_ROUTE, setupApp, overlayGone, newTestContext } from './helpers.js';
 
 test.beforeEach(async ({ page, context }) => {
     await setupApp(page, context);

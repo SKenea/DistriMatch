@@ -4,9 +4,8 @@
  * User stories couvertes : CLAUDE.md « Politique d'authentification » (UC1 a UC11), EPIC-T5.
  * Serveur simule la ou il le faut (voir helpers.js). Lancer : npm run test:functional
  */
-import { test, expect } from '@playwright/test';
 import { readFileSync } from 'node:fs';
-import { setupApp, openDistModal, loginForTest, captureEvents, BASE_URL, newTestContext } from './helpers.js';
+import { test, expect, setupApp, openDistModal, loginForTest, captureEvents, BASE_URL, newTestContext } from './helpers.js';
 
 test.beforeEach(async ({ page, context }) => {
     await setupApp(page, context);

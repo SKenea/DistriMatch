@@ -6,8 +6,7 @@
  * « Retour » (ou le retour du telephone) la ferme et rend ce qui etait dessous,
  * saisie comprise. La base est simulee la ou il le faut. Lancer : npm run test:functional
  */
-import { test, expect } from '@playwright/test';
-import { BASE_URL, EVENTS_ROUTE, setupApp, loginForTest, openSignalableFiche, newTestContext, openDistModal } from './helpers.js';
+import { test, expect, BASE_URL, EVENTS_ROUTE, setupApp, loginForTest, openSignalableFiche, newTestContext, openDistModal } from './helpers.js';
 
 const json = (body) => ({ status: 200, contentType: 'application/json', body: JSON.stringify(body) });
 

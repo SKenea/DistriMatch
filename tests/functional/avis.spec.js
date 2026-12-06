@@ -6,8 +6,7 @@
  * Serveur simule : table `reviews` et vue `distributor_ratings` interceptees.
  * Lancer : npm run test:functional
  */
-import { test, expect } from '@playwright/test';
-import { setupApp, loginForTest } from './helpers.js';
+import { test, expect, setupApp, loginForTest } from './helpers.js';
 
 test.beforeEach(async ({ page, context }) => {
     await setupApp(page, context);

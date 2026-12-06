@@ -4,8 +4,7 @@
  * User stories couvertes : audit UX-01 / UX-07 / UX-08 / UX-10, WCAG 2.4.3, 2.5.5, 1.4.3.
  * Serveur simule la ou il le faut (voir helpers.js). Lancer : npm run test:functional
  */
-import { test, expect } from '@playwright/test';
-import { setupApp, RPC_ROUTE, openSignalableFiche, signalFirstProduct, routeSignals, minutesAgoIso, collectSmallTargets, toastGeometry, collectTextIssues } from './helpers.js';
+import { test, expect, setupApp, RPC_ROUTE, openSignalableFiche, signalFirstProduct, routeSignals, minutesAgoIso, collectSmallTargets, toastGeometry, collectTextIssues } from './helpers.js';
 
 test.beforeEach(async ({ page, context }) => {
     await setupApp(page, context);
