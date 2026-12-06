@@ -19,6 +19,35 @@
      /auto 7). Backlog /auto VIDE : prochaines etapes = les 4 decisions de « A clarifier »
      puis les chantiers strategie (import OSM en premier), a cadrer avec Stephane. -->
 
+### EPIC-R8 Des tests qui survivent à la purge de la démo (Stéphane, 2026-12-06)
+Objectif : pouvoir lancer `purge_demo_data()` et couper le job `distrimatch-demo-nightly` le jour du
+pilote sans que la suite de tests passe au rouge.
+Valeur : le jour J, on efface la démo sans perdre le filet de sécurité des tests.
+Décision Stéphane 2026-12-06 : les E2E en ligne visent une **fiche de test cachée** (absente de la
+carte, de la liste, de la recherche et des chiffres, ouvrable par son lien).
+Hors périmètre : la purge elle-même et la coupure du job (décision de Stéphane le jour J), les
+constats mis de côté jusqu'après le POC (EPIC-R7).
+
+- [ ] TST-04 En tant que Stéphane, je veux que les tests fonctionnels lisent leurs propres fiches,
+  afin qu'ils restent verts quand la base ne contient plus la démo
+  - Acceptance : `setupApp` (et les tests qui chargent l'app autrement) servent une fixture locale
+    pour `distributors` / `products` au lieu de la vraie base ; les ids utilisés en dur (`dist-005`,
+    `dist-007`…) existent dans la fixture ; aucun test fonctionnel ne lit les fiches de la vraie base
+    (vérifié par un test garde-fou) ; `npm run test:functional` vert.
+- [ ] TST-05 En tant que testeur du pilote, je ne veux jamais voir la fiche de test des E2E, et en
+  tant que Stéphane je veux que les E2E connectés signalent sur elle, afin qu'ils marchent sans démo
+  - Acceptance : migration 036 : colonne `distributors.is_test` (posée ni changée par l'API, comme
+    `is_demo`), lisible par anon, une fiche de test publiée `e2e-test` avec des produits ; vues KPI
+    sans fiches de test ; front : fiche `isTest` absente de la carte, de la liste, de la recherche,
+    des stats et des favoris proposés, mais ouverte par `?id=e2e-test` ; E2E visiteur et connecté
+    sur `e2e-test` au lieu de `dist-007` ; tests unitaires / intégration du filtrage.
+- [ ] TST-06 En tant que Stéphane, je veux que les tests de la base créent leurs fiches eux-mêmes,
+  afin qu'ils restent justes après la purge
+  - Acceptance : `db.test.js` ne dépend plus de `dist-007` ni de fiches `is_demo` existantes (fiches
+    et produits créés dans la transaction annulée) ; les vérifications du job nocturne et des avis
+    de démo ne s'appliquent que si la démo existe encore ; preuve : la suite passe après
+    `purge_demo_data()` + `cron.unschedule` exécutés dans une transaction annulée.
+
 ### EPIC-R7 Tests et bibliothèques fiables pendant le POC (lots 7 Tests et 8 Scripts, revue du 2026-10-21)
 Objectif : pendant le POC, les tests ne dérangent pas les testeurs et ne faussent pas les chiffres,
 ils restent justes quoi que fassent les testeurs, ils couvrent les gestes clés, et l'app ne change
