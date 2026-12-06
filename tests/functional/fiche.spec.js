@@ -4,8 +4,7 @@
  * User stories couvertes : EPIC-T1 T1-US1/US2, EPIC-T2 (dispo ou pas), EPIC-T4 (style), EPIC-T5 (informer = privilege de compte), EPIC-T6 T6-US4 (session), rythme infere, fiches demo.
  * Serveur simule la ou il le faut (voir helpers.js). Lancer : npm run test:functional
  */
-import { test, expect } from '@playwright/test';
-import { BASE_URL, EVENTS_ROUTE, captureEvents, setupApp, openDistModal, loginForTest, RPC_ROUTE, openSignalableFiche, signalFirstProduct, chooseMachineState, routeEditWrites, routeSignals, minutesAgoIso, RHYTHM_ROUTE, kpiFixture, routeKpi, collectTextIssues, demoDistributorsFixture, routeDistributors, newTestContext } from './helpers.js';
+import { test, expect, BASE_URL, EVENTS_ROUTE, captureEvents, setupApp, openDistModal, loginForTest, RPC_ROUTE, openSignalableFiche, signalFirstProduct, chooseMachineState, routeEditWrites, routeSignals, minutesAgoIso, RHYTHM_ROUTE, kpiFixture, routeKpi, collectTextIssues, demoDistributorsFixture, routeDistributors, newTestContext } from './helpers.js';
 
 test.beforeEach(async ({ page, context }) => {
     await setupApp(page, context);

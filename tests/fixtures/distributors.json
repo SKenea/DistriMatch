@@ -1,0 +1,1231 @@
+[
+ {
+  "id": "dist-001",
+  "name": "Pizza Express Biarritz",
+  "type": "pizza",
+  "emoji": "🍕",
+  "address": "12 Avenue de la Grande Plage, 64200 Biarritz",
+  "city": "Biarritz",
+  "lat": 43.4832,
+  "lng": -1.5586,
+  "rating": 4.5,
+  "review_count": 127,
+  "status": "verified",
+  "last_verified": "2026-12-05T18:24:00+00:00",
+  "price_range": "€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 1,
+    "name": "Pizza Margherita",
+    "price": 8.5,
+    "available": true
+   },
+   {
+    "id": 2,
+    "name": "Pizza 4 Fromages",
+    "price": 10,
+    "available": true
+   },
+   {
+    "id": 3,
+    "name": "Pizza Basque (piment)",
+    "price": 11,
+    "available": true
+   },
+   {
+    "id": 4,
+    "name": "Pizza Végétarienne",
+    "price": 9.5,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-002",
+  "name": "Le Taloa du Fronton",
+  "type": "bakery",
+  "emoji": "🥖",
+  "address": "Place du Fronton, 64250 Espelette",
+  "city": "Espelette",
+  "lat": 43.3411,
+  "lng": -1.4486,
+  "rating": 4.8,
+  "review_count": 89,
+  "status": "verified",
+  "last_verified": "2026-12-05T18:05:00+00:00",
+  "price_range": "€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 5,
+    "name": "Taloa nature",
+    "price": 2.5,
+    "available": true
+   },
+   {
+    "id": 6,
+    "name": "Taloa jambon-fromage",
+    "price": 4.5,
+    "available": true
+   },
+   {
+    "id": 7,
+    "name": "Taloa chorizo",
+    "price": 4,
+    "available": true
+   },
+   {
+    "id": 8,
+    "name": "Gâteau Basque",
+    "price": 3.5,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-003",
+  "name": "Frites Fraîches Anglet",
+  "type": "fries",
+  "emoji": "🍟",
+  "address": "Centre Commercial BAB2, 64600 Anglet",
+  "city": "Anglet",
+  "lat": 43.4784,
+  "lng": -1.5147,
+  "rating": 4.2,
+  "review_count": 56,
+  "status": "verified",
+  "last_verified": "2026-12-06T01:50:00.272352+00:00",
+  "price_range": "€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 9,
+    "name": "Cornet de frites",
+    "price": 3.5,
+    "available": true
+   },
+   {
+    "id": 10,
+    "name": "Grande barquette",
+    "price": 5,
+    "available": true
+   },
+   {
+    "id": 11,
+    "name": "Frites sauce fromage",
+    "price": 5.5,
+    "available": true
+   },
+   {
+    "id": 12,
+    "name": "Frites piment d'Espelette",
+    "price": 4.5,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-004",
+  "name": "Fromages de Brebis Urrugne",
+  "type": "cheese",
+  "emoji": "🧀",
+  "address": "Route de Saint-Jean-de-Luz, 64122 Urrugne",
+  "city": "Urrugne",
+  "lat": 43.3628,
+  "lng": -1.6997,
+  "rating": 4.9,
+  "review_count": 203,
+  "status": "verified",
+  "last_verified": "2026-12-06T01:54:00.272352+00:00",
+  "price_range": "€€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 13,
+    "name": "Ossau-Iraty AOP (250g)",
+    "price": 8,
+    "available": true
+   },
+   {
+    "id": 14,
+    "name": "Tome de brebis (500g)",
+    "price": 12,
+    "available": true
+   },
+   {
+    "id": 15,
+    "name": "Fromage frais",
+    "price": 4.5,
+    "available": true
+   },
+   {
+    "id": 16,
+    "name": "Crottin de brebis",
+    "price": 3,
+    "available": false
+   }
+  ]
+ },
+ {
+  "id": "dist-005",
+  "name": "Plats Cuisinés Bayonne",
+  "type": "meals",
+  "emoji": "🍽️",
+  "address": "15 Rue Port-Neuf, 64100 Bayonne",
+  "city": "Bayonne",
+  "lat": 43.4929,
+  "lng": -1.4748,
+  "rating": 4.3,
+  "review_count": 78,
+  "status": "verified",
+  "last_verified": "2026-11-27T02:00:00.272352+00:00",
+  "price_range": "€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 18,
+    "name": "Poulet basquaise",
+    "price": 8.5,
+    "available": true
+   },
+   {
+    "id": 19,
+    "name": "Piperade aux oeufs",
+    "price": 7,
+    "available": true
+   },
+   {
+    "id": 20,
+    "name": "Chipirons à l'encre",
+    "price": 11,
+    "available": false
+   },
+   {
+    "id": 102,
+    "name": "Gateau basque",
+    "price": 6.5,
+    "available": true
+   },
+   {
+    "id": 17,
+    "name": "Axoa de veau",
+    "price": 9.5,
+    "available": false
+   }
+  ]
+ },
+ {
+  "id": "dist-006",
+  "name": "Lait Frais Hasparren",
+  "type": "dairy",
+  "emoji": "🥛",
+  "address": "Chemin de la Ferme, 64240 Hasparren",
+  "city": "Hasparren",
+  "lat": 43.3842,
+  "lng": -1.3056,
+  "rating": 4.6,
+  "review_count": 42,
+  "status": "verified",
+  "last_verified": "2026-12-06T01:46:00.272352+00:00",
+  "price_range": "€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 21,
+    "name": "Lait frais entier (1L)",
+    "price": 1.8,
+    "available": true
+   },
+   {
+    "id": 22,
+    "name": "Yaourt nature (x4)",
+    "price": 3.2,
+    "available": true
+   },
+   {
+    "id": 23,
+    "name": "Fromage blanc",
+    "price": 2.5,
+    "available": true
+   },
+   {
+    "id": 24,
+    "name": "Beurre fermier (250g)",
+    "price": 4,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-007",
+  "name": "Légumes Bio Cambo",
+  "type": "agricultural",
+  "emoji": "🥕",
+  "address": "Route des Thermes, 64250 Cambo-les-Bains",
+  "city": "Cambo-les-Bains",
+  "lat": 43.3592,
+  "lng": -1.4003,
+  "rating": 4.7,
+  "review_count": 91,
+  "status": "verified",
+  "last_verified": "2026-12-06T01:20:00.272352+00:00",
+  "price_range": "€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 25,
+    "name": "Panier légumes saison",
+    "price": 12,
+    "available": true
+   },
+   {
+    "id": 26,
+    "name": "Pommes de terre (2kg)",
+    "price": 4.5,
+    "available": true
+   },
+   {
+    "id": 27,
+    "name": "Carottes (1kg)",
+    "price": 3,
+    "available": true
+   },
+   {
+    "id": 28,
+    "name": "Salades (lot de 2)",
+    "price": 3.5,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-008",
+  "name": "Charcuterie Aldudes",
+  "type": "meat",
+  "emoji": "🥩",
+  "address": "Place de l'Église, 64430 Les Aldudes",
+  "city": "Les Aldudes",
+  "lat": 43.0972,
+  "lng": -1.4306,
+  "rating": 4.8,
+  "review_count": 156,
+  "status": "verified",
+  "last_verified": "2026-12-06T01:40:00.272352+00:00",
+  "price_range": "€€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 30,
+    "name": "Saucisson sec",
+    "price": 7.5,
+    "available": true
+   },
+   {
+    "id": 31,
+    "name": "Ventrèche",
+    "price": 6,
+    "available": true
+   },
+   {
+    "id": 32,
+    "name": "Pâté basque",
+    "price": 5,
+    "available": true
+   },
+   {
+    "id": 29,
+    "name": "Jambon de Bayonne (200g)",
+    "price": 9,
+    "available": false
+   }
+  ]
+ },
+ {
+  "id": "dist-009",
+  "name": "Miel & Terroir Ainhoa",
+  "type": "terroir",
+  "emoji": "🍯",
+  "address": "Rue Principale, 64250 Ainhoa",
+  "city": "Ainhoa",
+  "lat": 43.3047,
+  "lng": -1.4722,
+  "rating": 4.9,
+  "review_count": 67,
+  "status": "verified",
+  "last_verified": "2026-12-06T01:42:00.272352+00:00",
+  "price_range": "€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 33,
+    "name": "Miel de montagne (500g)",
+    "price": 12,
+    "available": true
+   },
+   {
+    "id": 34,
+    "name": "Confiture de cerises",
+    "price": 5.5,
+    "available": true
+   },
+   {
+    "id": 35,
+    "name": "Piment d'Espelette AOP",
+    "price": 8,
+    "available": true
+   },
+   {
+    "id": 36,
+    "name": "Gelée de coing",
+    "price": 4.5,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-010",
+  "name": "Distributeur Mixte St-Jean",
+  "type": "general",
+  "emoji": "🏪",
+  "address": "Boulevard Thiers, 64500 Saint-Jean-de-Luz",
+  "city": "Saint-Jean-de-Luz",
+  "lat": 43.3883,
+  "lng": -1.6603,
+  "rating": 4.1,
+  "review_count": 234,
+  "status": "verified",
+  "last_verified": "2026-11-27T02:00:00.272352+00:00",
+  "price_range": "€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 37,
+    "name": "Sandwich jambon-beurre",
+    "price": 4.5,
+    "available": true
+   },
+   {
+    "id": 38,
+    "name": "Salade composée",
+    "price": 6,
+    "available": true
+   },
+   {
+    "id": 39,
+    "name": "Boisson fraîche",
+    "price": 2,
+    "available": true
+   },
+   {
+    "id": 40,
+    "name": "Fruit frais",
+    "price": 1.5,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-011",
+  "name": "Pizza Guéthary Plage",
+  "type": "pizza",
+  "emoji": "🍕",
+  "address": "Avenue du Général de Gaulle, 64210 Guéthary",
+  "city": "Guéthary",
+  "lat": 43.4242,
+  "lng": -1.6097,
+  "rating": 4.4,
+  "review_count": 98,
+  "status": "verified",
+  "last_verified": "2026-12-05T18:12:00+00:00",
+  "price_range": "€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 41,
+    "name": "Pizza Royale",
+    "price": 11,
+    "available": true
+   },
+   {
+    "id": 42,
+    "name": "Pizza Surfeur",
+    "price": 12,
+    "available": true
+   },
+   {
+    "id": 43,
+    "name": "Pizza Calzone",
+    "price": 10.5,
+    "available": false
+   },
+   {
+    "id": 44,
+    "name": "Pizza Jambon",
+    "price": 9,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-012",
+  "name": "Boulangerie Auto Bidart",
+  "type": "bakery",
+  "emoji": "🥖",
+  "address": "Avenue de la Plage, 64210 Bidart",
+  "city": "Bidart",
+  "lat": 43.4375,
+  "lng": -1.5917,
+  "rating": 4.6,
+  "review_count": 145,
+  "status": "warning",
+  "last_verified": "2026-12-05T18:41:00+00:00",
+  "price_range": "€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 45,
+    "name": "Baguette tradition",
+    "price": 1.4,
+    "available": true
+   },
+   {
+    "id": 46,
+    "name": "Croissant pur beurre",
+    "price": 1.3,
+    "available": true
+   },
+   {
+    "id": 47,
+    "name": "Pain au chocolat",
+    "price": 1.4,
+    "available": true
+   },
+   {
+    "id": 48,
+    "name": "Brioche",
+    "price": 2.5,
+    "available": false
+   }
+  ]
+ },
+ {
+  "id": "dist-013",
+  "name": "Cidre Fermier Irouléguy",
+  "type": "terroir",
+  "emoji": "🍯",
+  "address": "Chemin des Vignes, 64220 Irouléguy",
+  "city": "Irouléguy",
+  "lat": 43.1633,
+  "lng": -1.2333,
+  "rating": 4.7,
+  "review_count": 54,
+  "status": "verified",
+  "last_verified": "2026-12-06T01:46:00.272352+00:00",
+  "price_range": "€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 49,
+    "name": "Cidre basque (75cl)",
+    "price": 6.5,
+    "available": true
+   },
+   {
+    "id": 50,
+    "name": "Vin Irouléguy rouge",
+    "price": 12,
+    "available": true
+   },
+   {
+    "id": 51,
+    "name": "Vin Irouléguy blanc",
+    "price": 11,
+    "available": true
+   },
+   {
+    "id": 52,
+    "name": "Patxaran",
+    "price": 15,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-014",
+  "name": "Oeufs Frais Ustaritz",
+  "type": "agricultural",
+  "emoji": "🥕",
+  "address": "Route de Bayonne, 64480 Ustaritz",
+  "city": "Ustaritz",
+  "lat": 43.3969,
+  "lng": -1.4556,
+  "rating": 4.5,
+  "review_count": 73,
+  "status": "verified",
+  "last_verified": "2026-12-06T01:20:00.272352+00:00",
+  "price_range": "€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 53,
+    "name": "Oeufs fermiers (x6)",
+    "price": 3,
+    "available": true
+   },
+   {
+    "id": 54,
+    "name": "Oeufs fermiers (x12)",
+    "price": 5.5,
+    "available": true
+   },
+   {
+    "id": 55,
+    "name": "Oeufs bio (x6)",
+    "price": 4,
+    "available": true
+   },
+   {
+    "id": 56,
+    "name": "Poule pondeuse",
+    "price": 15,
+    "available": false
+   }
+  ]
+ },
+ {
+  "id": "dist-015",
+  "name": "Poissonnerie Express Socoa",
+  "type": "meat",
+  "emoji": "🐟",
+  "address": "Port de Socoa, 64122 Ciboure",
+  "city": "Ciboure",
+  "lat": 43.3897,
+  "lng": -1.6803,
+  "rating": 4.8,
+  "review_count": 112,
+  "status": "verified",
+  "last_verified": "2026-11-27T02:00:00.272352+00:00",
+  "price_range": "€€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 57,
+    "name": "Thon rouge (200g)",
+    "price": 14,
+    "available": true
+   },
+   {
+    "id": 58,
+    "name": "Chipirons frais (300g)",
+    "price": 9,
+    "available": true
+   },
+   {
+    "id": 59,
+    "name": "Merlu (pièce)",
+    "price": 8,
+    "available": true
+   },
+   {
+    "id": 60,
+    "name": "Crevettes (200g)",
+    "price": 7,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-016",
+  "name": "Snack Bayonne Centre",
+  "type": "general",
+  "emoji": "🏪",
+  "address": "Rue d'Espagne, 64100 Bayonne",
+  "city": "Bayonne",
+  "lat": 43.4889,
+  "lng": -1.4756,
+  "rating": 3.9,
+  "review_count": 189,
+  "status": "warning",
+  "last_verified": "2026-12-06T01:47:00.272352+00:00",
+  "price_range": "€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 61,
+    "name": "Sandwich baguette",
+    "price": 4,
+    "available": true
+   },
+   {
+    "id": 62,
+    "name": "Chips",
+    "price": 1.5,
+    "available": true
+   },
+   {
+    "id": 63,
+    "name": "Canette soda",
+    "price": 1.8,
+    "available": true
+   },
+   {
+    "id": 64,
+    "name": "Chocolat",
+    "price": 1.2,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-017",
+  "name": "Fromagerie Larressore",
+  "type": "cheese",
+  "emoji": "🧀",
+  "address": "Place du Village, 64480 Larressore",
+  "city": "Larressore",
+  "lat": 43.3694,
+  "lng": -1.4389,
+  "rating": 4.6,
+  "review_count": 48,
+  "status": "verified",
+  "last_verified": "2026-12-06T01:52:00.272352+00:00",
+  "price_range": "€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 65,
+    "name": "Tomme fermière",
+    "price": 10,
+    "available": true
+   },
+   {
+    "id": 66,
+    "name": "Fromage affiné 6 mois",
+    "price": 14,
+    "available": true
+   },
+   {
+    "id": 67,
+    "name": "Fromage piment",
+    "price": 12,
+    "available": true
+   },
+   {
+    "id": 68,
+    "name": "Caillé de brebis",
+    "price": 5,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-018",
+  "name": "Pizza Nocturne Anglet",
+  "type": "pizza",
+  "emoji": "🍕",
+  "address": "Boulevard de la Mer, 64600 Anglet",
+  "city": "Anglet",
+  "lat": 43.5025,
+  "lng": -1.5253,
+  "rating": 4,
+  "review_count": 167,
+  "status": "verified",
+  "last_verified": "2026-12-05T18:01:00+00:00",
+  "price_range": "€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 69,
+    "name": "Pizza Classique",
+    "price": 8,
+    "available": true
+   },
+   {
+    "id": 70,
+    "name": "Pizza Spéciale",
+    "price": 10.5,
+    "available": true
+   },
+   {
+    "id": 71,
+    "name": "Pizza du Chef",
+    "price": 12,
+    "available": true
+   },
+   {
+    "id": 72,
+    "name": "Pizza XXL",
+    "price": 15,
+    "available": false
+   }
+  ]
+ },
+ {
+  "id": "dist-019",
+  "name": "Légumes Sare",
+  "type": "agricultural",
+  "emoji": "🥕",
+  "address": "Route du Col de Lizarrieta, 64310 Sare",
+  "city": "Sare",
+  "lat": 43.3131,
+  "lng": -1.58,
+  "rating": 4.9,
+  "review_count": 36,
+  "status": "verified",
+  "last_verified": "2026-12-06T01:43:00.272352+00:00",
+  "price_range": "€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 73,
+    "name": "Potimarron",
+    "price": 4,
+    "available": true
+   },
+   {
+    "id": 74,
+    "name": "Courge butternut",
+    "price": 3.5,
+    "available": true
+   },
+   {
+    "id": 75,
+    "name": "Betteraves",
+    "price": 2.5,
+    "available": true
+   },
+   {
+    "id": 76,
+    "name": "Haricots verts",
+    "price": 5,
+    "available": false
+   }
+  ]
+ },
+ {
+  "id": "dist-020",
+  "name": "Plats Maison Hendaye",
+  "type": "meals",
+  "emoji": "🍽️",
+  "address": "Boulevard de la Plage, 64700 Hendaye",
+  "city": "Hendaye",
+  "lat": 43.3617,
+  "lng": -1.7739,
+  "rating": 4.4,
+  "review_count": 82,
+  "status": "verified",
+  "last_verified": "2026-11-27T02:00:00.272352+00:00",
+  "price_range": "€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 77,
+    "name": "Marmitako",
+    "price": 10,
+    "available": true
+   },
+   {
+    "id": 78,
+    "name": "Ttoro (soupe de poisson)",
+    "price": 12,
+    "available": true
+   },
+   {
+    "id": 79,
+    "name": "Merlu koskera",
+    "price": 11,
+    "available": true
+   },
+   {
+    "id": 80,
+    "name": "Pintxos variés (x6)",
+    "price": 8,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-021",
+  "name": "Boulangerie 24h Mouguerre",
+  "type": "bakery",
+  "emoji": "🥖",
+  "address": "Zone Industrielle, 64990 Mouguerre",
+  "city": "Mouguerre",
+  "lat": 43.4728,
+  "lng": -1.4378,
+  "rating": 4.2,
+  "review_count": 95,
+  "status": "verified",
+  "last_verified": "2026-12-05T18:36:00+00:00",
+  "price_range": "€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 81,
+    "name": "Pain de campagne",
+    "price": 2.8,
+    "available": true
+   },
+   {
+    "id": 82,
+    "name": "Baguette",
+    "price": 1.2,
+    "available": true
+   },
+   {
+    "id": 83,
+    "name": "Viennoiseries (lot 4)",
+    "price": 4.5,
+    "available": true
+   },
+   {
+    "id": 84,
+    "name": "Tourte aux pommes",
+    "price": 12,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-022",
+  "name": "Viande Basque Mendionde",
+  "type": "meat",
+  "emoji": "🥩",
+  "address": "Route de Louhossoa, 64240 Mendionde",
+  "city": "Mendionde",
+  "lat": 43.3369,
+  "lng": -1.2947,
+  "rating": 4.7,
+  "review_count": 61,
+  "status": "verified",
+  "last_verified": "2026-12-06T00:00:00.272352+00:00",
+  "price_range": "€€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 85,
+    "name": "Côtes d'agneau (4 pcs)",
+    "price": 16,
+    "available": true
+   },
+   {
+    "id": 86,
+    "name": "Saucisses fraîches",
+    "price": 8,
+    "available": true
+   },
+   {
+    "id": 87,
+    "name": "Rôti de porc",
+    "price": 12,
+    "available": true
+   },
+   {
+    "id": 88,
+    "name": "Boudin basque",
+    "price": 7,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-023",
+  "name": "Yaourts Ferme Itxassou",
+  "type": "dairy",
+  "emoji": "🥛",
+  "address": "Quartier Église, 64250 Itxassou",
+  "city": "Itxassou",
+  "lat": 43.3297,
+  "lng": -1.4056,
+  "rating": 4.8,
+  "review_count": 77,
+  "status": "verified",
+  "last_verified": "2026-12-06T01:52:00.272352+00:00",
+  "price_range": "€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 89,
+    "name": "Yaourt nature (x4)",
+    "price": 3.5,
+    "available": true
+   },
+   {
+    "id": 90,
+    "name": "Yaourt cerise noire",
+    "price": 4,
+    "available": true
+   },
+   {
+    "id": 91,
+    "name": "Fromage blanc (500g)",
+    "price": 3.8,
+    "available": true
+   },
+   {
+    "id": 92,
+    "name": "Faisselle",
+    "price": 3,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-024",
+  "name": "Frites Gare Bayonne",
+  "type": "fries",
+  "emoji": "🍟",
+  "address": "Place de la Gare, 64100 Bayonne",
+  "city": "Bayonne",
+  "lat": 43.4958,
+  "lng": -1.4722,
+  "rating": 3.8,
+  "review_count": 203,
+  "status": "warning",
+  "last_verified": "2026-12-06T01:51:00.272352+00:00",
+  "price_range": "€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 93,
+    "name": "Frites classiques",
+    "price": 3,
+    "available": true
+   },
+   {
+    "id": 94,
+    "name": "Frites XL",
+    "price": 4.5,
+    "available": true
+   },
+   {
+    "id": 95,
+    "name": "Nuggets (x6)",
+    "price": 4,
+    "available": false
+   },
+   {
+    "id": 96,
+    "name": "Sauce au choix",
+    "price": 0.5,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-025",
+  "name": "Confitures Ascain",
+  "type": "terroir",
+  "emoji": "🍯",
+  "address": "Rue du Bourg, 64310 Ascain",
+  "city": "Ascain",
+  "lat": 43.345,
+  "lng": -1.6214,
+  "rating": 4.6,
+  "review_count": 52,
+  "status": "verified",
+  "last_verified": "2026-11-27T02:00:00.272352+00:00",
+  "price_range": "€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": [
+   {
+    "id": 97,
+    "name": "Confiture cerise noire",
+    "price": 6.5,
+    "available": true
+   },
+   {
+    "id": 98,
+    "name": "Confiture figue",
+    "price": 5.5,
+    "available": true
+   },
+   {
+    "id": 99,
+    "name": "Gelée de piment",
+    "price": 5,
+    "available": true
+   },
+   {
+    "id": 100,
+    "name": "Miel de châtaignier",
+    "price": 10,
+    "available": true
+   }
+  ]
+ },
+ {
+  "id": "dist-026",
+  "name": "Fiche sans produit",
+  "type": "terroir",
+  "emoji": "🍯",
+  "address": "Rue du Bourg, 64310 Ascain",
+  "city": "Ascain",
+  "lat": 43.348,
+  "lng": -1.6214,
+  "rating": 0,
+  "review_count": 0,
+  "status": "verified",
+  "last_verified": "2026-11-27T02:00:00.272352+00:00",
+  "price_range": "€€",
+  "is_user_added": false,
+  "is_demo": true,
+  "source": "demo",
+  "tz": "Europe/Paris",
+  "opening_hours": null,
+  "review_status": "published",
+  "created_at": "2026-04-13T16:08:12.445894+00:00",
+  "products": []
+ }
+]

@@ -7,8 +7,7 @@
  * une fiche refusee par la base (avis en erreur 23503).
  * Lancer : npm run test:functional
  */
-import { test, expect } from '@playwright/test';
-import { setupApp, loginForTest } from './helpers.js';
+import { test, expect, setupApp, loginForTest } from './helpers.js';
 
 const LOCAL_KEY = 'snackmatch_user_distributors';
 

@@ -4,8 +4,7 @@
  * User stories couvertes : US-4a (chat inactif, favoris qui notifient), EPIC-T1 T1-US4 (notification fiable), suivre un produit.
  * Serveur simule la ou il le faut (voir helpers.js). Lancer : npm run test:functional
  */
-import { test, expect } from '@playwright/test';
-import { setupApp, loginForTest, RPC_ROUTE, chooseMachineState, passWelcome } from './helpers.js';
+import { test, expect, setupApp, loginForTest, RPC_ROUTE, chooseMachineState, passWelcome } from './helpers.js';
 
 test.beforeEach(async ({ page, context }) => {
     await setupApp(page, context);

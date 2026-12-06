@@ -6,8 +6,7 @@
  * corrections, refuser sans motif). Base simulee ; ses regles sont testees par
  * tests/integration/db.test.js (022). Lancer : npm run test:functional
  */
-import { test, expect } from '@playwright/test';
-import { setupApp, loginForTest, minutesAgoIso } from './helpers.js';
+import { test, expect, setupApp, loginForTest, minutesAgoIso } from './helpers.js';
 
 test.beforeEach(async ({ page, context }) => {
     await setupApp(page, context);

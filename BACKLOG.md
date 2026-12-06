@@ -28,7 +28,7 @@ carte, de la liste, de la recherche et des chiffres, ouvrable par son lien).
 Hors périmètre : la purge elle-même et la coupure du job (décision de Stéphane le jour J), les
 constats mis de côté jusqu'après le POC (EPIC-R7).
 
-- [ ] TST-04 En tant que Stéphane, je veux que les tests fonctionnels lisent leurs propres fiches,
+- [x] TST-04 En tant que Stéphane, je veux que les tests fonctionnels lisent leurs propres fiches,
   afin qu'ils restent verts quand la base ne contient plus la démo
   - Acceptance : `setupApp` (et les tests qui chargent l'app autrement) servent une fixture locale
     pour `distributors` / `products` au lieu de la vraie base ; les ids utilisés en dur (`dist-005`,

@@ -4,8 +4,8 @@
  * User stories couvertes : Lot 4 (mesure 008, tableau de bord), confirmation maison, dedup.
  * Serveur simule la ou il le faut (voir helpers.js). Lancer : npm run test:functional
  */
-import { test, expect } from '@playwright/test';
-import { BASE_URL, captureEvents, setupApp, openDistModal, loginForTest, RPC_ROUTE, openSignalableFiche, signalFirstProduct, chooseMachineState, routeSignals, routeEditWrites, kpiFixture, routeKpi, passWelcome } from './helpers.js';
+import fs from 'node:fs';
+import { test, expect, BASE_URL, captureEvents, setupApp, openDistModal, loginForTest, RPC_ROUTE, openSignalableFiche, signalFirstProduct, chooseMachineState, routeSignals, routeEditWrites, kpiFixture, routeKpi, passWelcome } from './helpers.js';
 
 test.beforeEach(async ({ page, context }) => {
     await setupApp(page, context);
@@ -497,4 +497,11 @@ test.describe('19. Deux onglets ouverts (BUG-13)', () => {
         expect(await page.evaluate(() => JSON.parse(localStorage.getItem('snackmatch_user')).subscriptions)).toEqual([idB]);
         await page2.close();
     });
+});
+
+// TST-04 : les tests ne lisent jamais la vraie base
+test('TST-04 : les fiches viennent de la fixture, jamais de la vraie base', async ({ page }) => {
+    const fixture = JSON.parse(fs.readFileSync(new URL('../fixtures/distributors.json', import.meta.url), 'utf8'));
+    const ids = await page.evaluate(() => window.AppState.distributors.map(d => d.id));
+    expect([...ids].sort()).toEqual(fixture.map(d => d.id).sort());
 });

@@ -4,8 +4,7 @@
  * User stories couvertes : EPIC-T1 T1-US3 (burger depuis toutes les pages), audit UX-03/04/11/12, profil, mobile.
  * Serveur simule la ou il le faut (voir helpers.js). Lancer : npm run test:functional
  */
-import { test, expect } from '@playwright/test';
-import { setupApp, openDistModal, openSignalableFiche } from './helpers.js';
+import { test, expect, setupApp, openDistModal, openSignalableFiche } from './helpers.js';
 
 test.beforeEach(async ({ page, context }) => {
     await setupApp(page, context);

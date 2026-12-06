@@ -1,0 +1,127 @@
+[
+ {
+  "distributor_id": "dist-001",
+  "avis": 127,
+  "moyenne": 4.5
+ },
+ {
+  "distributor_id": "dist-002",
+  "avis": 89,
+  "moyenne": 4.8
+ },
+ {
+  "distributor_id": "dist-003",
+  "avis": 56,
+  "moyenne": 4.2
+ },
+ {
+  "distributor_id": "dist-004",
+  "avis": 203,
+  "moyenne": 4.9
+ },
+ {
+  "distributor_id": "dist-005",
+  "avis": 78,
+  "moyenne": 4.3
+ },
+ {
+  "distributor_id": "dist-006",
+  "avis": 42,
+  "moyenne": 4.6
+ },
+ {
+  "distributor_id": "dist-007",
+  "avis": 91,
+  "moyenne": 4.7
+ },
+ {
+  "distributor_id": "dist-008",
+  "avis": 156,
+  "moyenne": 4.8
+ },
+ {
+  "distributor_id": "dist-009",
+  "avis": 67,
+  "moyenne": 4.9
+ },
+ {
+  "distributor_id": "dist-010",
+  "avis": 234,
+  "moyenne": 4.1
+ },
+ {
+  "distributor_id": "dist-011",
+  "avis": 98,
+  "moyenne": 4.4
+ },
+ {
+  "distributor_id": "dist-012",
+  "avis": 145,
+  "moyenne": 4.6
+ },
+ {
+  "distributor_id": "dist-013",
+  "avis": 54,
+  "moyenne": 4.7
+ },
+ {
+  "distributor_id": "dist-014",
+  "avis": 73,
+  "moyenne": 4.5
+ },
+ {
+  "distributor_id": "dist-015",
+  "avis": 112,
+  "moyenne": 4.8
+ },
+ {
+  "distributor_id": "dist-016",
+  "avis": 189,
+  "moyenne": 3.9
+ },
+ {
+  "distributor_id": "dist-017",
+  "avis": 48,
+  "moyenne": 4.6
+ },
+ {
+  "distributor_id": "dist-018",
+  "avis": 167,
+  "moyenne": 4
+ },
+ {
+  "distributor_id": "dist-019",
+  "avis": 36,
+  "moyenne": 4.9
+ },
+ {
+  "distributor_id": "dist-020",
+  "avis": 82,
+  "moyenne": 4.4
+ },
+ {
+  "distributor_id": "dist-021",
+  "avis": 95,
+  "moyenne": 4.2
+ },
+ {
+  "distributor_id": "dist-022",
+  "avis": 61,
+  "moyenne": 4.7
+ },
+ {
+  "distributor_id": "dist-023",
+  "avis": 77,
+  "moyenne": 4.8
+ },
+ {
+  "distributor_id": "dist-024",
+  "avis": 203,
+  "moyenne": 3.8
+ },
+ {
+  "distributor_id": "dist-025",
+  "avis": 52,
+  "moyenne": 4.6
+ }
+]
